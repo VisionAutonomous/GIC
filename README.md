@@ -1,4 +1,4 @@
-# GIC
+# GIC v3.15
 
 **3D IoU-conditioned depth supervision for monocular 3D object detection**
 
@@ -41,7 +41,8 @@ python test.py  --data KITTI --weights gic.pth --output test.zip
 ```
 
 For fine-tuning, supply a compatible three-class detector checkpoint as `detector.pth`.
-The defaults are 11 epochs, batch size 8 and a learning rate of 0.0000125.
+The default batch size is 8 and the learning rate is 0.0000125.
+Each run saves its final checkpoint for evaluation, regardless of validation scores.
 The GIC loss weight rises to 0.2 over the first five epochs.
 Omit `--init` for random initialization and adjust `--epochs` and `--lr` for a full training run.
 The package contains source code and the split definition. Images and weights are external.

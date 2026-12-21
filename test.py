@@ -162,7 +162,7 @@ def prediction_args(description):
     parser.add_argument("--weights", type=Path, required=True)
     parser.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
     parser.add_argument("--batch-size", type=int, default=1)
-    parser.add_argument("--limit", type=int, help="Process only the first N images for a quick check")
+    parser.add_argument("--limit", type=int, help="First N images")
     return parser
 
 

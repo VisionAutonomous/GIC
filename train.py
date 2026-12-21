@@ -91,7 +91,7 @@ def main():
     parser.add_argument("--workers", type=int, default=0)
     parser.add_argument("--seed", type=int, default=123)
     parser.add_argument(
-        "--limit", type=int, help="Use only the first N training images for a quick check"
+        "--limit", type=int, help="First N training images"
     )
     args = parser.parse_args()
     if min(args.epochs, args.batch_size) < 1 or args.workers < 0 or not (0 < args.lr < math.inf):

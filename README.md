@@ -1,4 +1,4 @@
-# GIC v3.15
+# GIC
 
 **3D IoU-conditioned depth supervision for monocular 3D object detection**
 

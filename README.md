@@ -50,9 +50,3 @@ The package contains source code and the split definition. Images and weights ar
 For a quick check, append `--limit 4 --batch-size 2` to a command and add `--epochs 1` for training.
 Run validation on the full split for reportable scores.
 The test ZIP contains one prediction file per image. KITTI evaluates test predictions separately.
-
-## Study results
-
-The companion archive `GIC_source.zip` (Zenodo DOI `10.5281/zenodo.25467595`) contains the study data and analysis scripts.
-After extraction, run `python reproduce_tables.py` from the archive's `GIC/` directory.
-See `STUDY.md` for the files used in Tables 2-6, Figs 3-5 and the matched comparison in Section 6.1.
